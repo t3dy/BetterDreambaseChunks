@@ -1,0 +1,140 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: var(--text-xl);
+  color: var(--text-primary);
+}
+
+.funnel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: var(--space-4);
+}
+
+.funnelStep {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.funnelLabel {
+  width: 180px;
+  flex-shrink: 0;
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  text-align: right;
+}
+
+.funnelBarOuter {
+  flex: 1;
+  height: 24px;
+  background: var(--bg-elevated);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.funnelBarInner {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-amber), var(--accent-orange));
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+.funnelValue {
+  width: 80px;
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--accent-amber);
+  text-align: right;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: var(--space-4);
+}
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: border-color 0.15s;
+}
+
+.card:hover {
+  border-color: var(--border-active);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.convTitle {
+  font-size: var(--text-sm);
+  font-weight: 500;
+  color: var(--text-primary) !important;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.convTitle:hover {
+  color: var(--accent-cyan) !important;
+}
+
+.cardMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-tertiary);
+}
+
+.ideaNames {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-1);
+}
+
+.ideaName {
+  padding: 2px 8px;
+  background: rgba(240, 160, 48, 0.08);
+  border: 1px solid var(--border-subtle);
+  border-radius: 999px;
+  font-size: 0.7rem;
+  color: var(--accent-amber);
+}
+
+@media (max-width: 640px) {
+  .funnelLabel {
+    width: 120px;
+    font-size: var(--text-xs);
+  }
+  .funnelValue {
+    width: 60px;
+    font-size: var(--text-xs);
+  }
+}

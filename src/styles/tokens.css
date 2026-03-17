@@ -1,0 +1,71 @@
+:root {
+  --bg-deep: #0a0a0f;
+  --bg-surface: #12121a;
+  --bg-elevated: #1a1a2e;
+  --bg-hover: #22223a;
+  --border-subtle: #2a2a40;
+  --border-active: #3a3a5c;
+
+  --text-primary: #e8e8f0;
+  --text-secondary: #a0a0b8;
+  --text-tertiary: #606078;
+  --text-muted: #404058;
+
+  --accent-amber: #f0a030;
+  --accent-gold: #d4a017;
+  --accent-orange: #e07020;
+  --accent-ember: #c04010;
+  --accent-cyan: #40c8e0;
+  --accent-purple: #7c6fe0;
+  --accent-green: #40b868;
+  --accent-blue: #3080d0;
+
+  --comp-game: #e07020;
+  --comp-dh: #40c8e0;
+  --comp-novelty: #b040d0;
+  --comp-density: #606078;
+  --comp-creative: #40b868;
+
+  --cat-game: #e07020;
+  --cat-app: #3080d0;
+  --cat-educational: #40b868;
+  --cat-other: #808098;
+
+  --mat-sketch: #404058;
+  --mat-design: #40c8e0;
+  --mat-prototype: #40b868;
+  --mat-built: #f0a030;
+
+  --src-chatgpt: #10a37f;
+  --src-claude: #d97706;
+  --src-llm-html: #7c6fe0;
+  --src-llm-pdf: #6366f1;
+  --src-sms: #606078;
+  --src-twitter: #1d9bf0;
+  --src-facebook: #1877f2;
+
+  --score-peak: #d4a017;
+  --score-high: #f0a030;
+  --score-mid: #3080d0;
+  --score-low: #506080;
+  --score-floor: #404058;
+
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', monospace;
+  --font-sans: 'Inter', 'SF Pro', system-ui, sans-serif;
+  --font-display: 'Fraunces', 'Georgia', serif;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+}

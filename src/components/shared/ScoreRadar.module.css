@@ -1,0 +1,9 @@
+.radar {
+  display: block;
+}
+
+.label {
+  font-family: var(--font-mono);
+  font-size: 9px;
+  fill: var(--text-tertiary);
+}

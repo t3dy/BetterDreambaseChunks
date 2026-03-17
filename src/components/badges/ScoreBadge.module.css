@@ -1,0 +1,58 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.sm {
+  width: 28px;
+  height: 28px;
+  font-size: 0.65rem;
+}
+
+.md {
+  width: 36px;
+  height: 36px;
+  font-size: 0.75rem;
+}
+
+.lg {
+  width: 48px;
+  height: 48px;
+  font-size: 1rem;
+}
+
+.peak {
+  background: rgba(212, 160, 23, 0.2);
+  color: var(--score-peak);
+  border: 2px solid var(--score-peak);
+}
+
+.high {
+  background: rgba(240, 160, 48, 0.15);
+  color: var(--score-high);
+  border: 2px solid var(--score-high);
+}
+
+.mid {
+  background: rgba(48, 128, 208, 0.15);
+  color: var(--score-mid);
+  border: 2px solid var(--score-mid);
+}
+
+.low {
+  background: rgba(80, 96, 128, 0.15);
+  color: var(--score-low);
+  border: 2px solid var(--score-low);
+}
+
+.floor {
+  background: rgba(64, 64, 88, 0.15);
+  color: var(--score-floor);
+  border: 2px solid var(--score-floor);
+}

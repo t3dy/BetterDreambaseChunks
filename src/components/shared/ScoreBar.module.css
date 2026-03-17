@@ -1,0 +1,44 @@
+.wrapper {
+  position: relative;
+}
+
+.bar {
+  display: flex;
+  height: 8px;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--bg-elevated);
+  gap: 1px;
+}
+
+.segment {
+  min-width: 3px;
+  transition: opacity 0.15s;
+  cursor: default;
+}
+
+.segment:hover {
+  opacity: 0.8;
+}
+
+.empty {
+  flex: 1;
+  background: var(--border-subtle);
+}
+
+.tooltip {
+  position: absolute;
+  top: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 2px 8px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-primary);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 10;
+}
