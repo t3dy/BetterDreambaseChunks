@@ -1,0 +1,984 @@
+{
+  "generated_at": "2026-03-17T13:36:25.394189",
+  "pipeline_config": {
+    "limit": 100,
+    "min_score": 20.0,
+    "total_segments_queried": 100,
+    "after_dedup": 81,
+    "removed_dupes": 19,
+    "conversations_bundled": 61
+  },
+  "bundles": [
+    {
+      "conv_id": 3608,
+      "conv_title": "Ants Farming Fungi Evolution",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 56.5,
+      "segment_ids": [
+        44094
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Ant Fungus Farming Multi-Genre Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2405,
+      "conv_title": "__Game__",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 53.4,
+      "segment_ids": [
+        24816
+      ],
+      "ideas_extracted": 0,
+      "idea_names": [],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2975,
+      "conv_title": "Renaissance painter's worldbuilding",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 51.7,
+      "segment_ids": [
+        29445
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Lab Roguelike RPG Sim"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 188,
+      "conv_title": "Pygame Maze Game Design",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 50.5,
+      "segment_ids": [
+        3173
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Orchard of Light Kabbalistic Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3661,
+      "conv_title": "Pygame Maze Game Design",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 50.5,
+      "segment_ids": [
+        46008
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Orchard of Light Kabbalistic Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 585,
+      "conv_title": "Algorithms in Wonderland",
+      "source": "chatgpt",
+      "segment_count": 2,
+      "top_score": 48.2,
+      "segment_ids": [
+        12256,
+        12248
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alice in Wonderland Algorithm Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2697,
+      "conv_title": "Medieval science apprenticeship game design",
+      "source": "claude",
+      "segment_count": 2,
+      "top_score": 48.2,
+      "segment_ids": [
+        25985,
+        25987
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Medieval Alchemy Apprenticeship RPG Sim"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3204,
+      "conv_title": "Joseph Ritson Robin Hood",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 46.3,
+      "segment_ids": [
+        32626,
+        32624
+      ],
+      "ideas_extracted": 2,
+      "idea_names": [
+        "Dungeon Crawling Auto-Battler with Drafting",
+        "Greenwood Trilogy Robin Hood Strategy Games"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 434,
+      "conv_title": "Canterbury Cathedral Economic Structure",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 41.0,
+      "segment_ids": [
+        7401
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Clerical Underworld Manuscript Copying Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3640,
+      "conv_title": "Game Playtest Feedback Form",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 40.8,
+      "segment_ids": [
+        45279,
+        45275
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Themed Board Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 633,
+      "conv_title": "Game Playtest Feedback Form",
+      "source": "chatgpt",
+      "segment_count": 2,
+      "top_score": 40.4,
+      "segment_ids": [
+        15110,
+        15106
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Themed Board Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3213,
+      "conv_title": "Explaining a Tweet",
+      "source": "llm_logs_html",
+      "segment_count": 4,
+      "top_score": 40.0,
+      "segment_ids": [
+        32843,
+        32839,
+        32840,
+        32844
+      ],
+      "ideas_extracted": 4,
+      "idea_names": [
+        "Personal Knowledge Archive Curation System",
+        "Codex Engine Digital Humanities Platform",
+        "Alchemical Process Simulator",
+        "Procedural Text Adventure Engine"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 37,
+      "conv_title": "Desktop Dungeons and Similar Games",
+      "source": "chatgpt",
+      "segment_count": 2,
+      "top_score": 39.9,
+      "segment_ids": [
+        792,
+        801
+      ],
+      "ideas_extracted": 5,
+      "idea_names": [
+        "Scholarly to Game Idea Generator",
+        "Alchemy Knowledge Base for Game Design",
+        "Procedural Dungeon Designer with Alchemical Stages",
+        "Interactive Scholarly Exploration Game",
+        "Esoteric Network Visualization Tool"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2797,
+      "conv_title": "Game Dev Career Path",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 39.7,
+      "segment_ids": [
+        27318,
+        27319
+      ],
+      "ideas_extracted": 4,
+      "idea_names": [
+        "Tarot Assistant Website with Procgen",
+        "Bubble Bog Witch Metroidvania Prototype",
+        "Interactive Digital Editions of Esoteric Texts",
+        "Snake Autobattler Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2359,
+      "conv_title": "Custom GPT Game Apps",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 38.9,
+      "segment_ids": [
+        24770
+      ],
+      "ideas_extracted": 5,
+      "idea_names": [
+        "Custom GPT Esoteric Library Game Engine",
+        "Monastic Simulator Game",
+        "Tarot Based RPG",
+        "Alchemy Crafting Puzzle Game",
+        "Esoteric Beat Builder Music Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 285,
+      "conv_title": "Digital Edition Resources",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 38.1,
+      "segment_ids": [
+        4591
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Renaissance Esoteric Text Digital Edition"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3587,
+      "conv_title": "Monteverdi Alchemy Game Ideas",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 37.9,
+      "segment_ids": [
+        43312
+      ],
+      "ideas_extracted": 5,
+      "idea_names": [
+        "Orfeo Alchemist Music RPG",
+        "Counterpoint and Chrysopoeia Strategy Game",
+        "Celestial Cantor Rhythm Roguelike",
+        "Maier Madrigal Machine Puzzle Game",
+        "Musica Hermetica Open World Exploration"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 347,
+      "conv_title": "Alchemy Game Mechanics",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 37.8,
+      "segment_ids": [
+        5787
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Tabletop Game with Unity Prototype"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2317,
+      "conv_title": "2025-05-21_Kenelm-Digby-Game-Ideas",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 37.6,
+      "segment_ids": [
+        24706
+      ],
+      "ideas_extracted": 5,
+      "idea_names": [
+        "Kenelm Digby Narrative Adventure Game",
+        "Tincture and Treason Roguelite Pirate Sim",
+        "The Powder of Sympathy Puzzle Deduction Game",
+        "Codex Vitriol Build-a-Grimoire RPG",
+        "Spirit Architect God Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2737,
+      "conv_title": "Python Alchemy PDF Database",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 37.3,
+      "segment_ids": [
+        26349,
+        26348
+      ],
+      "ideas_extracted": 4,
+      "idea_names": [
+        "LLM Powered John Dee Text Adventure",
+        "Grimoire Magic Diagram Interactive App",
+        "McKenna Alchemy Vitalism Game",
+        "Scholarly Text Mining Pipeline for Games"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2318,
+      "conv_title": "2025-05-22_Monteverdi-Alchemy-Game-Ideas",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 37.2,
+      "segment_ids": [
+        24707
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Monteverdi Alchemy Music RPG Collection"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 558,
+      "conv_title": "Coding Kirby's Dream Course",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 36.8,
+      "segment_ids": [
+        10186
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "KDC-Inspired Level Design Tool"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3588,
+      "conv_title": "Plato Game Concept",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 36.4,
+      "segment_ids": [
+        43313
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Soul's Dominion Platonic Emoji Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 549,
+      "conv_title": "Roguelike Game Development Plan",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 36.2,
+      "segment_ids": [
+        9817
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Ultima 5 Inspired Alchemical Roguelike"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 173,
+      "conv_title": "Elemental Emoji Puzzle Game",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 36.1,
+      "segment_ids": [
+        2874
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Elemental Emoji Puzzle Land"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 183,
+      "conv_title": "Digestion and Alcohol Metabolism",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 35.8,
+      "segment_ids": [
+        3122
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Medieval Alchemy RPG with Real Chemistry"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 500,
+      "conv_title": "Alchemy Game Tutorial Design",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 35.8,
+      "segment_ids": [
+        8605
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Box Pushing Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 557,
+      "conv_title": "Alchemical Puzzle Game Mechanics",
+      "source": "chatgpt",
+      "segment_count": 3,
+      "top_score": 35.8,
+      "segment_ids": [
+        10072,
+        10090,
+        10089
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Canvas Alchemy Grid Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3599,
+      "conv_title": "Alchemical Puzzle Game Mechanics",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 35.8,
+      "segment_ids": [
+        43613,
+        43630
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Canvas Alchemy Grid Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 1901,
+      "conv_title": "2025-01-02_Python-Alchemy-PDF-Database",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 35.7,
+      "segment_ids": [
+        24272
+      ],
+      "ideas_extracted": 3,
+      "idea_names": [
+        "Alchemy PDF Knowledge Database Pipeline",
+        "LLM-Powered Alchemical Text Adventure",
+        "Alchemical Research Assistant Module"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3574,
+      "conv_title": "Desktop Dungeons and Similar Games",
+      "source": "llm_logs_html",
+      "segment_count": 3,
+      "top_score": 35.7,
+      "segment_ids": [
+        43150,
+        43158,
+        43140
+      ],
+      "ideas_extracted": 5,
+      "idea_names": [
+        "Flip the Wizard Roguelike Card Game",
+        "Scholarly-to-Game Idea Generator",
+        "Alchemy Knowledge Base for Game Design",
+        "Procedural Alchemical Dungeon Designer",
+        "Interactive Scholarly Exploration Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 406,
+      "conv_title": "Qix Puzzle Art Game",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 35.5,
+      "segment_ids": [
+        6745
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Qix-like Psychedelic Geometry Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3455,
+      "conv_title": "Alchemy Game Tutorial Design",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 35.4,
+      "segment_ids": [
+        38231
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Box-Pushing Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 683,
+      "conv_title": "Mythological Allusions Summary",
+      "source": "chatgpt",
+      "segment_count": 2,
+      "top_score": 35.4,
+      "segment_ids": [
+        18276,
+        18270
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Atalanta Fugiens Alchemical RPG"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2695,
+      "conv_title": "Alchemist's Craft: Artisan Roguelike",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 35.1,
+      "segment_ids": [
+        25963
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Artisan Alchemist Historical Roguelike"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2582,
+      "conv_title": "Simplified Roguelike Dungeon Crawler",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 35.1,
+      "segment_ids": [
+        25464
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Medieval Alchemical Roguelike with Level Editor"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 567,
+      "conv_title": "Games Learning Alchemy Board Game ",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 35.1,
+      "segment_ids": [
+        10800
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Alchemy Board Game with Experimentation Mechanic"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 377,
+      "conv_title": "Procedural Laser Maze Design",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 34.9,
+      "segment_ids": [
+        6202
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Procedural Mirror Maze Laser Puzzle"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2296,
+      "conv_title": "2025-01-10_Game-Dev-Career-Path",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 34.9,
+      "segment_ids": [
+        24683
+      ],
+      "ideas_extracted": 3,
+      "idea_names": [
+        "Procedural Tarot Reading Web App",
+        "MTG Creature-Type Explorer and Deck Builder",
+        "Bubble Bog Witch Metroidvania Prototype"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2668,
+      "conv_title": "Capture the Cone: Autobattler with Middle School Misfits",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 34.9,
+      "segment_ids": [
+        25824
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Capture the Cone Middle School Autobattler"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2895,
+      "conv_title": "Goth Poliphilo Review",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 34.8,
+      "segment_ids": [
+        28011
+      ],
+      "ideas_extracted": 2,
+      "idea_names": [
+        "Allegorical Narratives as Video Games",
+        "Conference of the Birds Emoji Artifact Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 249,
+      "conv_title": "Marble Madness Game Prototype",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 34.7,
+      "segment_ids": [
+        3898
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Marble Madness 3D Ball Rolling Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2977,
+      "conv_title": "Shakespeare occult analysis",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 34.6,
+      "segment_ids": [
+        29468
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Renaissance Occult Language Stylometry Platform"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 528,
+      "conv_title": "Spiritual Alchemy Close Reading",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 34.5,
+      "segment_ids": [
+        9490
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Visions of Zosimos Alchemy Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3662,
+      "conv_title": "Qix Puzzle Art Game",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 34.5,
+      "segment_ids": [
+        46027
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Qix-Style Psychedelic Geometry Art Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2325,
+      "conv_title": "2025-12-14_Dungeon-crawling-auto-battler",
+      "source": "llm_logs_pdf",
+      "segment_count": 1,
+      "top_score": 34.2,
+      "segment_ids": [
+        24734
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Dungeon Crawling Draft Auto-Battler"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3527,
+      "conv_title": "Custom GPT for Magic Decks",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 34.1,
+      "segment_ids": [
+        40920
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Non-AI Magic the Gathering Draft Assistant"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2658,
+      "conv_title": "Clam Layperson: A Bill Hicks-Inspired Artifact Game",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 34.0,
+      "segment_ids": [
+        25776
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Clam Lappers Bill Hicks Emoji Racing Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3491,
+      "conv_title": "Games Learning Alchemy Board Game",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 34.0,
+      "segment_ids": [
+        39183
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Historical Alchemy Board Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2557,
+      "conv_title": "Wordtris: A Python Puzzle Game with Dictionary API Integration",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 33.9,
+      "segment_ids": [
+        25283
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Wordtris Letter-Falling Word Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3584,
+      "conv_title": "Game Cover Art Ideas",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 33.9,
+      "segment_ids": [
+        43288
+      ],
+      "ideas_extracted": 3,
+      "idea_names": [
+        "Iron Oxide Pigment History Puzzle Game",
+        "Ancient Pigment Trade Simulation Game",
+        "Alchemist's Palette Pigment Crafting RPG"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 566,
+      "conv_title": "Alchemy Board Game Code Fix",
+      "source": "chatgpt",
+      "segment_count": 3,
+      "top_score": 33.8,
+      "segment_ids": [
+        10718,
+        10558,
+        10444
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "The Alchemist's Lab Board Game App"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3691,
+      "conv_title": "Tarot Courts Game Design",
+      "source": "llm_logs_html",
+      "segment_count": 2,
+      "top_score": 33.6,
+      "segment_ids": [
+        46786,
+        46785
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Tarot Court Cards Strategy Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 3503,
+      "conv_title": "Spiritual Alchemy Close Reading",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 33.4,
+      "segment_ids": [
+        39816
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Visions of Zosimos Puzzle Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2733,
+      "conv_title": "Download ChatGPT Conversation",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 33.3,
+      "segment_ids": [
+        26318
+      ],
+      "ideas_extracted": 2,
+      "idea_names": [
+        "Alchemy Studies PDF Knowledge Assistant",
+        "Alchemist Scholar Value Profile Learning Tool"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 75,
+      "conv_title": "Twitter Archive Data Mining",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 33.2,
+      "segment_ids": [
+        1187
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Twitter Archive Esoteric Studies Analyzer"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2989,
+      "conv_title": "Summary of contents",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 33.0,
+      "segment_ids": [
+        30438
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Digital Humanities Edition Web Platform"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2678,
+      "conv_title": "Super Minesweeper Kart: Puzzle-Racing Mashup",
+      "source": "claude",
+      "segment_count": 1,
+      "top_score": 33.0,
+      "segment_ids": [
+        25853
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Super Minesweeper Kart Puzzle Racer"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 2828,
+      "conv_title": "Analytic Philosophy on Kant",
+      "source": "llm_logs_html",
+      "segment_count": 1,
+      "top_score": 32.9,
+      "segment_ids": [
+        27714
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Personality-Driven Roguelike Autobattler"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 170,
+      "conv_title": "Systems of Linear Equations",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 32.9,
+      "segment_ids": [
+        2848
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Harvest Equations Farming Strategy Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    },
+    {
+      "conv_id": 578,
+      "conv_title": "Mancala Game HTML Guide",
+      "source": "chatgpt",
+      "segment_count": 1,
+      "top_score": 32.8,
+      "segment_ids": [
+        11858
+      ],
+      "ideas_extracted": 1,
+      "idea_names": [
+        "Occult-Themed Mancala Variant Game"
+      ],
+      "extraction_timestamp": "2026-03-16T21:00:00"
+    }
+  ]
+}

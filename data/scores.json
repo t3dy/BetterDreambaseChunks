@@ -1,0 +1,227 @@
+{
+  "generated_at": "2026-03-17T13:36:26.047008",
+  "total_segments": 132460,
+  "scored_segments": 127803,
+  "distribution": {
+    "buckets": [
+      {
+        "min": 0,
+        "max": 5,
+        "count": 73090
+      },
+      {
+        "min": 5,
+        "max": 10,
+        "count": 37674
+      },
+      {
+        "min": 10,
+        "max": 15,
+        "count": 10619
+      },
+      {
+        "min": 15,
+        "max": 20,
+        "count": 3568
+      },
+      {
+        "min": 20,
+        "max": 25,
+        "count": 1950
+      },
+      {
+        "min": 25,
+        "max": 30,
+        "count": 661
+      },
+      {
+        "min": 30,
+        "max": 35,
+        "count": 185
+      },
+      {
+        "min": 35,
+        "max": 40,
+        "count": 41
+      },
+      {
+        "min": 40,
+        "max": 45,
+        "count": 5
+      },
+      {
+        "min": 45,
+        "max": 50,
+        "count": 4
+      },
+      {
+        "min": 50,
+        "max": 55,
+        "count": 4
+      },
+      {
+        "min": 55,
+        "max": 60,
+        "count": 2
+      }
+    ],
+    "thresholds": [
+      {
+        "threshold": 0,
+        "count": 127803,
+        "pct": 100.0
+      },
+      {
+        "threshold": 5,
+        "count": 54713,
+        "pct": 42.81
+      },
+      {
+        "threshold": 10,
+        "count": 17039,
+        "pct": 13.33
+      },
+      {
+        "threshold": 15,
+        "count": 6420,
+        "pct": 5.02
+      },
+      {
+        "threshold": 20,
+        "count": 2852,
+        "pct": 2.23
+      },
+      {
+        "threshold": 25,
+        "count": 902,
+        "pct": 0.71
+      },
+      {
+        "threshold": 30,
+        "count": 241,
+        "pct": 0.19
+      },
+      {
+        "threshold": 35,
+        "count": 56,
+        "pct": 0.04
+      },
+      {
+        "threshold": 40,
+        "count": 15,
+        "pct": 0.01
+      },
+      {
+        "threshold": 50,
+        "count": 6,
+        "pct": 0.0
+      }
+    ]
+  },
+  "component_means": {
+    "all": {
+      "game": 2.12,
+      "dh": 0.48,
+      "novelty": 0.26,
+      "density": 1.67
+    },
+    "above_20": {
+      "game": 12.14,
+      "dh": 1.72,
+      "novelty": 2.34,
+      "density": 3.49
+    }
+  },
+  "source_distribution": {
+    "all": [
+      {
+        "source": "sms",
+        "count": 78213,
+        "pct": 61.2
+      },
+      {
+        "source": "chatgpt",
+        "count": 22307,
+        "pct": 17.5
+      },
+      {
+        "source": "llm_logs_html",
+        "count": 18634,
+        "pct": 14.6
+      },
+      {
+        "source": "twitter",
+        "count": 4765,
+        "pct": 3.7
+      },
+      {
+        "source": "facebook",
+        "count": 2101,
+        "pct": 1.6
+      },
+      {
+        "source": "claude",
+        "count": 1020,
+        "pct": 0.8
+      },
+      {
+        "source": "llm_logs_pdf",
+        "count": 461,
+        "pct": 0.4
+      },
+      {
+        "source": "pkd_chats",
+        "count": 276,
+        "pct": 0.2
+      },
+      {
+        "source": "google_chat",
+        "count": 26,
+        "pct": 0.0
+      }
+    ],
+    "above_20": [
+      {
+        "source": "llm_logs_html",
+        "count": 1383,
+        "pct": 48.5
+      },
+      {
+        "source": "chatgpt",
+        "count": 1183,
+        "pct": 41.5
+      },
+      {
+        "source": "claude",
+        "count": 154,
+        "pct": 5.4
+      },
+      {
+        "source": "llm_logs_pdf",
+        "count": 67,
+        "pct": 2.3
+      },
+      {
+        "source": "twitter",
+        "count": 41,
+        "pct": 1.4
+      },
+      {
+        "source": "sms",
+        "count": 15,
+        "pct": 0.5
+      },
+      {
+        "source": "facebook",
+        "count": 9,
+        "pct": 0.3
+      }
+    ]
+  },
+  "classification": {
+    "artifact": 861,
+    "normal": 127803,
+    "oversized": 2745,
+    "tiny": 1051
+  }
+}
